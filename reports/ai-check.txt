@@ -1,0 +1,7 @@
+# 提纲校验（verify_outline.py）
+输入：outline.md / outline.docx / mapping.csv
+生成时间：由运行环境给出（见 git 提交记录）
+
+[AC3] AI 态度与红线至少 4 题，覆盖可起草/禁止/对外复核/数据边界
+ai_questions 4, ai_draftable 1, ai_forbidden 1, ai_external_review 1, ai_data_boundary 1
+命中：Q23=ai_draftable, Q24=ai_forbidden, Q25=ai_external_review, Q26=ai_data_boundary

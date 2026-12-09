@@ -1,0 +1,7 @@
+# 排序卡校验（verify_card.py）
+输入：card.md / card.pdf
+
+[AC2] 8 模块排序题 + A4 一页可打印排序卡（边距 15mm、字号≥9pt、黑白可辨）
+card_pages 1, card_size_a4 1, card_rows 8, card_cols 3, card_reason_lines 8, rank_boxes 8, margin_mm 15.0, min_font_pt 9.0, gray_only 1, reason_capacity_chars 54
+页边距实测（mm）：左 15.0 右 15.0 上 17.5 下 17.0
+理由栏宽度（pt）：266.5，9pt 两行容量 54 字

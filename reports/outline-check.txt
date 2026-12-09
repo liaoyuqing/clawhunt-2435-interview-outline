@@ -1,0 +1,6 @@
+# 提纲校验（verify_outline.py）
+输入：outline.md / outline.docx / mapping.csv
+生成时间：由运行环境给出（见 git 提交记录）
+
+[AC1] 提纲 25–35 题、8 部分、每题有目的与议题
+questions 30, parts 8, questions_in_range 1, part_counts [3,4,4,4,3,4,4,4], purpose_filled 30/30, topic_mapped 30/30, mapping_rows 30

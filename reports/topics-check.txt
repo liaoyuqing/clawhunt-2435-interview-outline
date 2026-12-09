@@ -1,0 +1,6 @@
+# 映射表校验（verify_topics.py）
+输入：mapping.csv / mapping.md / outline.md
+
+[映射] 30 行六列，议题编号成体系且与提纲逐字一致
+mapping_rows 30, mapping_cols 6, topics_unique 30, parts_covered 8, topic_pattern_ok 30/30, example_rows 4, example_qids Q07/Q11/Q15/Q30, outline_topic_match 30/30, outline_purpose_match 30/30, md_csv_consistent 1
+议题分布：B1=3、B2=4、B3=4、B4=4、B5=3、B6=4、B7=4、B8=4

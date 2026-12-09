@@ -1,0 +1,56 @@
+# 全流程实跑日志（build/run_all.py）
+
+[1/8] python build/build_outline.py --out outline.md
+  EXIT=0
+  OUTLINE_WRITTEN outline.md lines=314
+
+[2/8] python build/build_mapping.py --csv mapping.csv --md mapping.md
+  EXIT=0
+  MAPPING_WRITTEN rows=30 csv_bytes=4828 md_bytes=5438
+
+[3/8] python build/build_card.py --md card.md --pdf card.pdf
+  EXIT=0
+  CARD_WRITTEN md=card.md md_bytes=1027 pdf=card.pdf pdf_bytes=4303 preview=evidence\card-preview.png bytes=141293
+
+[4/8] python build/build_docx.py --out outline.docx
+  EXIT=0
+  DOCX_WRITTEN outline.docx bytes=42260
+
+[5/8] python build/verify_outline.py --src outline.md --docx outline.docx --map mapping.csv
+  EXIT=0
+  [AC1] questions 30, parts 8, questions_in_range 1, part_counts [3,4,4,4,3,4,4,4], purpose_filled 30/30, topic_mapped 30/30, mapping_rows 30
+  [AC3] ai_questions 4, ai_draftable 1, ai_forbidden 1, ai_external_review 1, ai_data_boundary 1
+  [AC4] example_questions 4, example_phrase_present 4/4, hits Q07/Q11/Q15/Q30
+  [DOCX] docx_md_identical 1, compared_fields 120, md_questions 30, docx_questions 30
+  RESULT: PASS
+
+[6/8] python build/verify_card.py --card card.md --pdf card.pdf --pages 1
+  EXIT=0
+  card_pages 1, card_size_a4 1, card_rows 8, card_cols 3, card_reason_lines 8, rank_boxes 8, margin_mm 15.0, min_font_pt 9.0, gray_only 1, reason_capacity_chars 54
+  margins mm: left 15.0 right 15.0 top 17.5 bottom 17.0
+  RESULT: PASS
+
+[7/8] python build/verify_topics.py --map mapping.csv --md mapping.md --src outline.md
+  EXIT=0
+  mapping_rows 30, mapping_cols 6, topics_unique 30, parts_covered 8, topic_pattern_ok 30/30, example_rows 4, example_qids Q07/Q11/Q15/Q30, outline_topic_match 30/30, outline_purpose_match 30/30, md_csv_consistent 1
+  RESULT: PASS
+
+[8/8] python build/negative_control.py 
+  EXIT=0
+  # 反向对照：故意打坏产物后校验必须变红
+  
+  - 场景：提纲删掉一道题的提问目的
+    退出码：1（期望非 0）
+    判据行：[AC1] questions 30, parts 8, questions_in_range 1, part_counts [3,4,4,4,3,4,4,4], purpose_filled 29/30, topic_mapped 30/30, mapping_rows 30
+  
+  - 场景：排序卡删掉一行模块
+    退出码：1（期望非 0）
+    判据行：card_pages 1, card_size_a4 1, card_rows 7, card_cols 3, card_reason_lines 8, rank_boxes 8, margin_mm 15.0, min_font_pt 9.0, gray_only 1, reason_capacity_chars 54
+  
+  - 场景：映射表把议题编号改成体系外编号
+    退出码：1（期望非 0）
+    判据行：mapping_rows 30, mapping_cols 6, topics_unique 30, parts_covered 8, topic_pattern_ok 29/30, example_rows 4, example_qids Q07/Q11/Q15/Q30, outline_topic_match 29/30, outline_purpose_match 30/30, md_csv_consistent 0
+  
+  RESULT: PASS
+
+汇总：8/8 步 EXIT=0

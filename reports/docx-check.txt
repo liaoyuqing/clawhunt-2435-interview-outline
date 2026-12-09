@@ -1,0 +1,6 @@
+# 提纲校验（verify_outline.py）
+输入：outline.md / outline.docx / mapping.csv
+生成时间：由运行环境给出（见 git 提交记录）
+
+[一致性] Word 与 Markdown 的题号/题干/目的/议题逐字一致
+docx_md_identical 1, compared_fields 120, md_questions 30, docx_questions 30

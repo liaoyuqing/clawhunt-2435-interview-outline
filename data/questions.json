@@ -1,0 +1,390 @@
+{
+  "meta": {
+    "pid": 2435,
+    "title": "【S1-INT-006】管理层访谈提纲：转型目标、指标与数字化期望",
+    "duration": "60–90 分钟",
+    "total": 30
+  },
+  "parts": [
+    {
+      "no": 1,
+      "cn": "一",
+      "name": "转型目标",
+      "count": 3
+    },
+    {
+      "no": 2,
+      "cn": "二",
+      "name": "会员与业务",
+      "count": 4
+    },
+    {
+      "no": 3,
+      "cn": "三",
+      "name": "指标与经营看板",
+      "count": 4
+    },
+    {
+      "no": 4,
+      "cn": "四",
+      "name": "组织与岗位",
+      "count": 4
+    },
+    {
+      "no": 5,
+      "cn": "五",
+      "name": "决策与审批",
+      "count": 3
+    },
+    {
+      "no": 6,
+      "cn": "六",
+      "name": "数据主权与安全",
+      "count": 4
+    },
+    {
+      "no": 7,
+      "cn": "七",
+      "name": "AI 态度与红线",
+      "count": 4
+    },
+    {
+      "no": 8,
+      "cn": "八",
+      "name": "第一期成功标准与主要顾虑",
+      "count": 4
+    }
+  ],
+  "questions": [
+    {
+      "part": 1,
+      "stem": "从「场地运营方」到「产业资源连接平台」，您认为最实质的三个变化是什么？",
+      "purpose": "锚定「转型」在管理层口中的定义，避免后续所有讨论建立在各自的想象上。",
+      "topic": "B1-01",
+      "topicName": "转型定义",
+      "summary": "转型最实质的三个变化",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q01"
+    },
+    {
+      "part": 1,
+      "stem": "三年后如果转型成功，会员愿意留下来、并且愿意向同行推荐的理由，会和今天有什么不同？",
+      "purpose": "校准三年愿景，确认愿景落在会员可感知的价值上，而不是一句口号。",
+      "topic": "B1-02",
+      "topicName": "三年愿景",
+      "summary": "三年后会员留下的理由",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q02"
+    },
+    {
+      "part": 1,
+      "stem": "第一期（30 周、6 个阶段）结束时，哪三件可以被观察到、也能被计数的事情，能让您判断方向是对的？",
+      "purpose": "把愿景拆成阶段性、可验证的成果，为后续的验收口径提供原始素材。",
+      "topic": "B1-03",
+      "topicName": "阶段成果",
+      "summary": "第一期结束的可观察变化",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q03"
+    },
+    {
+      "part": 2,
+      "stem": "现在的 100 家会员，在规模、行业和决策链条上有什么共同点？您更希望接下来新增哪一类会员？",
+      "purpose": "界定目标会员画像，明确新增客群的筛选口径。",
+      "topic": "B2-01",
+      "topicName": "目标客群",
+      "summary": "目标会员画像与新增客群",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q04"
+    },
+    {
+      "part": 2,
+      "stem": "会员在第二年续约时，最看重的是场地、是人脉、还是某类具体服务？请按重要度排一下。",
+      "purpose": "识别价值锚点，为续约动作和会员分层找到真实依据。",
+      "topic": "B2-02",
+      "topicName": "价值锚点",
+      "summary": "续约看重的价值排序",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q05"
+    },
+    {
+      "part": 2,
+      "stem": "过去一年没有续约的会员，您会把原因归到哪几类上？这几类里哪一类最让您意外？",
+      "purpose": "核实流失主因，暴露管理层认知与真实数据之间的偏差。",
+      "topic": "B2-03",
+      "topicName": "流失归因",
+      "summary": "未续约的归因分类",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q06"
+    },
+    {
+      "part": 2,
+      "stem": "请举一个具体例子：某家会员用上了哪项服务之后，明显更依赖你们了？",
+      "purpose": "取一个可复述的价值事例，用来校验价值主张是否站得住。",
+      "topic": "B2-04",
+      "topicName": "价值事例",
+      "summary": "会员依赖加深的具体例子",
+      "example": true,
+      "ai_kind": null,
+      "qid": "Q07"
+    },
+    {
+      "part": 3,
+      "stem": "您和您的管理团队现在每周、每月固定看哪些数字？分别由谁看、多久看一次？",
+      "purpose": "盘点现有指标与查看节奏，界定驾驶舱的最小指标集合。",
+      "topic": "B3-01",
+      "topicName": "指标盘点",
+      "summary": "现在固定看的数与查看节奏",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q08"
+    },
+    {
+      "part": 3,
+      "stem": "这些数字分别从哪个系统或者哪张表来？中间要经过几道手工整理的环节？",
+      "purpose": "定位数据来源与口径断点，判断哪些环节需要先做接口、哪些先做规范。",
+      "topic": "B3-02",
+      "topicName": "数据来源与口径",
+      "summary": "数字的来源与手工环节",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q09"
+    },
+    {
+      "part": 3,
+      "stem": "这些数字里，哪几个您最不敢直接拿来用？是口径不清、更新不及时，还是录入本身就不准？",
+      "purpose": "暴露数据质量问题，为数据可信度分层和校验规则定优先级。",
+      "topic": "B3-03",
+      "topicName": "数据可信度",
+      "summary": "最不敢直接用的数字",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q10"
+    },
+    {
+      "part": 3,
+      "stem": "请举一个具体例子：某个数字出错，导致你们做了一次错误的判断或者动作。",
+      "purpose": "取一个数据失效的真实用例，说明出错代价，作为校验规则的来源。",
+      "topic": "B3-04",
+      "topicName": "数据失效事例",
+      "summary": "数字出错导致误判的例子",
+      "example": true,
+      "ai_kind": null,
+      "qid": "Q11"
+    },
+    {
+      "part": 4,
+      "stem": "招商、会员运营、活动、行政这几条线现在各有多少人？考核主要看什么？眼下最缺哪一类人？",
+      "purpose": "摸清编制、考核与人力缺口，判断新系统要替谁省下多少动作。",
+      "topic": "B4-01",
+      "topicName": "编制与考核",
+      "summary": "编制、考核与人力缺口",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q12"
+    },
+    {
+      "part": 4,
+      "stem": "哪些岗位的关键动作，比如判断一家企业值不值得引进来，目前只存在于某个人的经验里？",
+      "purpose": "识别单点依赖，为知识库与 SOP 工作台确定优先抽取的对象。",
+      "topic": "B4-02",
+      "topicName": "单点依赖",
+      "summary": "只存在于个人经验的关键动作",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q13"
+    },
+    {
+      "part": 4,
+      "stem": "员工离职时，客户关系、沟通记录和报价历史实际上是怎么交接的？有没有书面的交接清单？",
+      "purpose": "评估交接缺口，量化知识随人流失的风险面。",
+      "topic": "B4-03",
+      "topicName": "交接现状",
+      "summary": "离职时的关系与资料交接",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q14"
+    },
+    {
+      "part": 4,
+      "stem": "请举一个具体例子：某位同事离职之后，哪些信息随之消失了？后来是怎么补回来的？",
+      "purpose": "取一个知识流失的真实事例，说明补回来的成本。",
+      "topic": "B4-04",
+      "topicName": "知识流失事例",
+      "summary": "离职后信息消失的例子",
+      "example": true,
+      "ai_kind": null,
+      "qid": "Q15"
+    },
+    {
+      "part": 5,
+      "stem": "报价、合同签署、活动立项、对外发布这四类事项，现在分别由谁拍板？金额或影响范围不同是否分级？",
+      "purpose": "画出审批权限表与分级阈值，作为工作流配置的输入。",
+      "topic": "B5-01",
+      "topicName": "审批权限",
+      "summary": "四类事项的审批权限",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q16"
+    },
+    {
+      "part": 5,
+      "stem": "这四类事项里，哪一类等待的时间最长？通常卡在谁那里？平均要几天？",
+      "purpose": "定位流程瓶颈与等待成本，判断哪些节点该并行、哪些该提前。",
+      "topic": "B5-02",
+      "topicName": "流程瓶颈",
+      "summary": "卡得最久的审批环节",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q17"
+    },
+    {
+      "part": 5,
+      "stem": "有没有先做后补的情形？如果有，什么情况下允许先做，补的期限和留痕要求是什么？",
+      "purpose": "识别制度外操作，为合规留痕和异常提醒设计边界。",
+      "topic": "B5-03",
+      "topicName": "制度外操作",
+      "summary": "先做后补的边界与留痕",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q18"
+    },
+    {
+      "part": 6,
+      "stem": "系统私有化部署在客户自己的云账号上，对您来说是硬约束还是可以谈？如果可以谈，边界在哪里？",
+      "purpose": "确认部署与数据驻留约束，避免方案在部署形态上返工。",
+      "topic": "B6-01",
+      "topicName": "部署约束",
+      "summary": "私有化部署的约束边界",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q19"
+    },
+    {
+      "part": 6,
+      "stem": "哪些数据一旦外流会造成实质损失？请按严重程度说出前两类。",
+      "purpose": "划定敏感数据范围与分级，作为字段级权限和脱敏规则的依据。",
+      "topic": "B6-02",
+      "topicName": "敏感数据分级",
+      "summary": "外流会造成损失的数据",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q20"
+    },
+    {
+      "part": 6,
+      "stem": "员工离职时，客户数据和文档交接的底线是什么？哪些必须留下，哪些允许带走？",
+      "purpose": "定下数据交接红线，明确离职冻结与移交的动作边界。",
+      "topic": "B6-03",
+      "topicName": "交接红线",
+      "summary": "离职数据交接的底线",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q21"
+    },
+    {
+      "part": 6,
+      "stem": "外部工具，包括 AI 工具，接触会员数据时，您的接受程度可以分几档？每档的差别是什么？",
+      "purpose": "定外部工具的数据边界，为白名单和审批流提供分级口径。",
+      "topic": "B6-04",
+      "topicName": "外部工具边界",
+      "summary": "外部工具接触数据的接受分档",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q22"
+    },
+    {
+      "part": 7,
+      "stem": "哪些材料可以放心交给 AI 起草，比如邮件、方案初稿、会议纪要、周报？",
+      "purpose": "划定可起草范围，让 AI 辅助工具从低风险场景切入。",
+      "topic": "B7-01",
+      "topicName": "可起草范围",
+      "summary": "可交给 AI 起草的材料",
+      "example": false,
+      "ai_kind": "draftable",
+      "qid": "Q23"
+    },
+    {
+      "part": 7,
+      "stem": "哪些事绝不能交给 AI 做，比如报价、合同条款、对客承诺、绩效评定？请给出您心里的清单。",
+      "purpose": "列出禁止清单，形成不可逾越的红线，写进工具的能力边界。",
+      "topic": "B7-02",
+      "topicName": "禁止清单",
+      "summary": "绝不能交给 AI 的事",
+      "example": false,
+      "ai_kind": "forbidden",
+      "qid": "Q24"
+    },
+    {
+      "part": 7,
+      "stem": "对外发布的内容是否必须人工复核？复核人是谁？复核的过程怎么留痕？",
+      "purpose": "定对外复核的责任链与留痕要求，保证出问题能追溯到人。",
+      "topic": "B7-03",
+      "topicName": "对外复核",
+      "summary": "对外内容的复核与留痕",
+      "example": false,
+      "ai_kind": "external_review",
+      "qid": "Q25"
+    },
+    {
+      "part": 7,
+      "stem": "会员的原始数据和沟通记录，能不能进入外部 AI 工具？如果不能，哪些脱敏后的内容可以？",
+      "purpose": "定 AI 工具的数据边界，明确脱敏口径与可用范围。",
+      "topic": "B7-04",
+      "topicName": "AI 数据边界",
+      "summary": "AI 工具的数据边界",
+      "example": false,
+      "ai_kind": "data_boundary",
+      "qid": "Q26"
+    },
+    {
+      "part": 8,
+      "stem": "第一期结束时，用什么可量化的标准判断这套平台算成功？请给两到三个指标和各自的阈值。",
+      "purpose": "锁定验收口径与阈值，避免验收时口径漂移。",
+      "topic": "B8-01",
+      "topicName": "验收阈值",
+      "summary": "第一期成功的量化阈值",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q27"
+    },
+    {
+      "part": 8,
+      "stem": "您现在最大的顾虑是什么？如果最坏的情况发生，会是什么样子？",
+      "purpose": "暴露风险偏好与预案需求，用于设计灰度与回滚策略。",
+      "topic": "B8-02",
+      "topicName": "风险与预案",
+      "summary": "最大顾虑与最坏情况",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q28"
+    },
+    {
+      "part": 8,
+      "stem": "请把八个模块按第一期上线的优先级排一次序，并说明前三名的理由（使用一页排序卡）。",
+      "purpose": "取优先级与模块之间的依赖判断，作为分期建设的直接依据。",
+      "topic": "B8-03",
+      "topicName": "模块优先级",
+      "summary": "八个模块的优先级排序",
+      "example": false,
+      "ai_kind": null,
+      "qid": "Q29"
+    },
+    {
+      "part": 8,
+      "stem": "请举一个具体例子：过去上过某个系统或者工具，上线之后没人用，原因是什么？",
+      "purpose": "取一个采纳失败的事例，为推广节奏和培训设计提供依据。",
+      "topic": "B8-04",
+      "topicName": "采纳失败事例",
+      "summary": "系统上线没人用的例子",
+      "example": true,
+      "ai_kind": null,
+      "qid": "Q30"
+    }
+  ]
+}

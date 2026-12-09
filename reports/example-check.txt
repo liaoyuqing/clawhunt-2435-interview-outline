@@ -1,0 +1,6 @@
+# 提纲校验（verify_outline.py）
+输入：outline.md / outline.docx / mapping.csv
+生成时间：由运行环境给出（见 git 提交记录）
+
+[AC4] 至少 3 题要求举出具体事例
+example_questions 4, example_phrase_present 4/4, hits Q07/Q11/Q15/Q30
