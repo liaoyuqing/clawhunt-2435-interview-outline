@@ -17,9 +17,9 @@
 | `mapping.csv` | 题目与蓝图议题映射表（30 行六列） | mapping_rows 30、mapping_cols 6 |
 | `mapping.md` | 映射表 Markdown 版 | md_csv_consistent 1 |
 | `data/questions.json` | 单一数据源：30 题、8 部分、议题名称 | 所有产物都由它生成 |
-| `build/verify_outline.py` | 提纲校验（含 Word 与 Markdown 逐字比对） | 见第四节 |
-| `build/verify_card.py` | 排序卡校验（页数、版式、字号、灰度） | 见第四节 |
-| `build/verify_topics.py` | 映射表校验（议题体系与逐字一致） | 见第四节 |
+| `scripts/verify_outline.py` | 提纲校验（含 Word 与 Markdown 逐字比对） | 见第四节 |
+| `scripts/verify_card.py` | 排序卡校验（页数、版式、字号、灰度） | 见第四节 |
+| `scripts/verify_topics.py` | 映射表校验（议题体系与逐字一致） | 见第四节 |
 | `reports/*.txt` | 各脚本真实输出日志 | 与命令一一对应 |
 | `evidence/card-preview.png` | 排序卡 PDF 第 1 页的打印预览渲染图 | 与 `card.pdf` 同源 |
 | `evidence/docx-preview.png` | Word 版第 1 页的预览渲染图 | 仅作预览，不参与校验 |
@@ -29,7 +29,7 @@
 ```
 .
 ├── data/questions.json      # 30 题数据（题干、目的、议题、是否举例）
-├── build/                   # 4 个生成脚本 + 3 个校验脚本 + 反向对照 + 一键脚本
+├── scripts/                   # 4 个生成脚本 + 3 个校验脚本 + 反向对照 + 一键脚本
 ├── reports/                 # 校验日志（真实命令输出）
 ├── evidence/                # 排序卡打印预览图
 ├── outline.md / outline.docx
@@ -59,7 +59,7 @@ python -m pip install -r requirements.txt
 ### 一键重建并自检
 
 ```
-python build/run_all.py
+python scripts/run_all.py
 ```
 
 依次执行 4 个生成脚本、3 个校验脚本和 1 个反向对照，全部写入 `reports/test-log.txt`。
@@ -72,16 +72,16 @@ python build/run_all.py
 ### 分步命令
 
 ```
-python build/build_outline.py --out outline.md
-python build/build_mapping.py --csv mapping.csv --md mapping.md
-python build/build_card.py --md card.md --pdf card.pdf
-python build/build_docx.py --out outline.docx
+python scripts/build_outline.py --out outline.md
+python scripts/build_mapping.py --csv mapping.csv --md mapping.md
+python scripts/build_card.py --md card.md --pdf card.pdf
+python scripts/build_docx.py --out outline.docx
 
-python build/verify_outline.py --src outline.md --docx outline.docx --map mapping.csv
-python build/verify_card.py    --card card.md --pdf card.pdf --pages 1
-python build/verify_topics.py  --map mapping.csv --md mapping.md --src outline.md
+python scripts/verify_outline.py --src outline.md --docx outline.docx --map mapping.csv
+python scripts/verify_card.py    --card card.md --pdf card.pdf --pages 1
+python scripts/verify_topics.py  --map mapping.csv --md mapping.md --src outline.md
 
-python build/negative_control.py
+python scripts/negative_control.py
 ```
 
 每条校验命令成功时打印各自判据串并以 `RESULT: PASS` 收尾、退出码 0；不满足时打印 `RESULT: FAIL` 与具体问题、退出码 1。
